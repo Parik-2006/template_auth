@@ -171,3 +171,26 @@ def logout():
 # -------------------------------
 if __name__ == "__main__":
     app.run(debug=True)
+
+"""
+Here is the **explanation in simple words, in comment-style, without showing any code**:
+
+---
+
+* This route handles the profile page of the website.
+* First, it checks whether the user is logged in by looking for the “user” key inside the session.
+* If the user is not found in the session, it means the person is not logged in, so they are redirected to the login page.
+* If the user is logged in, then the profile page template is displayed and the user information stored in the session is passed to that template.
+
+---
+
+* This part is the logout route.
+* When this route is opened, it clears the entire session, meaning all stored login information is removed.
+* Once the session is cleared, the user is redirected back to the login page.
+
+---
+
+* This final part tells Python to start the Flask web server only when this file is run directly.
+* The server runs in debug mode, which means errors are shown clearly and the server automatically reloads whenever the code changes.
+
+"""
